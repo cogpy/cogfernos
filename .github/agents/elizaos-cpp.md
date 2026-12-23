@@ -75,7 +75,7 @@ The ElizaOS C++ framework implements a layered cognitive architecture with five 
 #### 4. AI Core System
 - **State Composition**: Decision-making engines with state composition
 - **Pattern Recognition**: Sophisticated pattern recognition for behavioral adaptation
-- **Reasoning Engine**: PLN (Probabilistic Logic Networks) integration framework
+- **Reasoning Engine**: TLN (Tensor Logic Networks) integration framework
 - **Symbolic-Neural Integration**: Hybrid reasoning combining symbolic and neural approaches
 
 **Key Components**:
