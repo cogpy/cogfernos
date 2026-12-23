@@ -1,3 +1,5 @@
+# Copyright (C) 2026 by OpenCog Foundation
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # Makefile for OpenCog Kernel Unit Tests
 # Builds and runs all C-based unit tests
 

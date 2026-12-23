@@ -1,4 +1,6 @@
 #!/bin/bash
+# Copyright (C) 2026 by OpenCog Foundation
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # Comprehensive test runner for all OpenCog Kernel AGI tests
 # Runs C unit tests and Python tests
 

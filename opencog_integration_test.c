@@ -1,4 +1,8 @@
 /*
+ * Copyright (C) 2025-2026 by OpenCog Foundation
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
+/*
  * OpenCog Kernel-based AGI Integration Test
  * Validates that our revolutionary approach works with existing frameworks
  */

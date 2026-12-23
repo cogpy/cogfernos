@@ -1,4 +1,6 @@
 #!/bin/bash
+# Copyright (C) 2025-2026 by OpenCog Foundation
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # Comprehensive test runner for all Inferno OS features
 # This script runs tests for all components in the correct order
 

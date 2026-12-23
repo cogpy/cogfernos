@@ -3,6 +3,7 @@ different portions are therefore subject to different licence terms.
 The bulk of the tree is covered by the permissive MIT licence reproduced below.
 Individual components might have their own NOTICE and LICENCE files
 that cover their content. Specifically, FreeType is used under the FreeType licence.
+The parts added for OpenCog are under the GNU Affero General Public License: see LICENSING.md.
 With the exception of various Bigelow & Holmes fonts,
 all software licences used allow modification and redistribution.
 Any fonts that are copyright Bigelow & Holmes allow redistribution only as part of an Inferno

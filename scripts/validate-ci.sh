@@ -1,4 +1,6 @@
 #!/bin/bash
+# Copyright (C) 2025-2026 by OpenCog Foundation
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # Simple validation script to test CI workflow components locally
 
 set -e

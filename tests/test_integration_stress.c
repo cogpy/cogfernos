@@ -1,4 +1,8 @@
 /*
+ * Copyright (C) 2026 by OpenCog Foundation
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
+/*
  * Integration and Stress Tests for OpenCog Kernel AGI
  * Tests system-wide integration and performance under load
  */
