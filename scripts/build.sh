@@ -1,4 +1,6 @@
 #!/bin/bash
+# Copyright (C) 2025-2026 by OpenCog Foundation
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # Inferno OS build script following the exact sequence from the issue
 # This script replicates the successful build sequence provided
 

@@ -1,4 +1,8 @@
 /*
+ * Copyright (C) 2026 by OpenCog Foundation
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
+/*
  * OpenCog Kernel Bridge for Tensor Logic
  *
  * Provides integration between the Tensor Logic neural-symbolic

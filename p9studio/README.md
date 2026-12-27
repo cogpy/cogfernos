@@ -76,3 +76,7 @@ row reports in the status line.
   so the preview cannot drift from the program.
 - `studio.c`: preview, editor and generator.
 - `p9studio`: the wrapper script.
+
+## License
+
+Copyright (C) 2026 by OpenCog Foundation, `AGPL-3.0-or-later`; see [LICENSE](LICENSE).

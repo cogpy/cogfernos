@@ -1,4 +1,8 @@
 /*
+ * Copyright (C) 2026 by OpenCog Foundation
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
+/*
  * Exhaustive Unit Tests for lib9 Utility Functions
  * Tests string, format, and utility functions from lib9
  */

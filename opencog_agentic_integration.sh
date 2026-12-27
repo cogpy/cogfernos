@@ -1,4 +1,6 @@
 #!/bin/bash
+# Copyright (C) 2025-2026 by OpenCog Foundation
+# SPDX-License-Identifier: AGPL-3.0-or-later
 
 # OpenCog Kernel-based AGI Integration with Agentic Cognitive Grammar
 # This script demonstrates how the revolutionary kernel-based AGI

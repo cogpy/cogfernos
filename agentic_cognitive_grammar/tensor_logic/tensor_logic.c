@@ -1,4 +1,8 @@
 /*
+ * Copyright (C) 2026 by OpenCog Foundation
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
+/*
  * Tensor Logic Implementation - Neural-Symbolic Unification for AGI
  *
  * Implements the core tensor logic operations that unify deep learning

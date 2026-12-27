@@ -1,4 +1,6 @@
 #!/bin/sh
+# Copyright (C) 2026 by OpenCog Foundation
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # p9studio: design, preview and generate libdraw apps from .ui layouts
 here=$(cd "$(dirname "$0")" && pwd)
 PLAN9=${PLAN9:-/usr/local/plan9}

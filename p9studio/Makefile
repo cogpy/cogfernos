@@ -1,3 +1,5 @@
+# Copyright (C) 2026 by OpenCog Foundation
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # needs plan9port: PLAN9 set and $PLAN9/bin in PATH
 all: studio
 
